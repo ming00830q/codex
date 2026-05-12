@@ -1,13 +1,21 @@
-# Wyckoff Trade Tool
+# Codex Public Projects
+
+This repository collects public-safe prototypes, templates, and reusable tools.
+Private runtime data, generated reports, bot/webhook configuration, customer
+materials, OCR source documents, local logs, and credentials are intentionally
+excluded.
+
+## Projects
+
+- `trade_tool/`: Wyckoff-style daily stock scanning and research prototype.
+- `enterprise-support-copilot-template/`: Public-safe template for enterprise
+  support knowledge bases and handoff copilot workflows.
+
+## Wyckoff Trade Tool
 
 A local Python prototype for daily stock scanning and research. It combines
 Minervini SEPA/VCP style trend filters with Wyckoff 2.0 inspired structure,
 volume profile, risk, backtest, and report generation workflows.
-
-This public repository contains only the reusable source code, tests, and a
-synthetic CSV example. Private runtime data, database files, generated reports,
-bot/webhook configuration, customer materials, OCR source documents, and local
-logs are intentionally excluded.
 
 ## Features
 
